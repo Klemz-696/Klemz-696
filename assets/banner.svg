@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Clément Klemz Sauzède — BTS SIO SISR">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="50%" stop-color="#0b1428"/>
+      <stop offset="100%" stop-color="#060a16"/>
+    </linearGradient>
+    <radialGradient id="pg1" cx="20%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pg2" cx="85%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pborder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="psweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="pgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+    <clipPath id="pclip"><rect x="1" y="1" width="1198" height="278" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#pclip)">
+    <rect width="1200" height="280" rx="20" fill="url(#pbg)"/>
+    <rect width="1200" height="280" fill="url(#pgrid)"/>
+    <rect width="1200" height="280" fill="url(#pg1)"/>
+    <rect width="1200" height="280" fill="url(#pg2)"/>
+    <!-- Sweeping glow lines -->
+    <rect x="-360" y="0" width="360" height="3" fill="url(#psweep)">
+      <animate attributeName="x" from="-360" to="1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-360" y="277" width="360" height="3" fill="url(#psweep)">
+      <animate attributeName="x" from="1200" to="-360" dur="5.6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Floating network nodes on right -->
+    <g stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.2">
+      <line x1="930" y1="78" x2="1040" y2="128"/>
+      <line x1="1040" y1="128" x2="1125" y2="74"/>
+      <line x1="1040" y1="128" x2="1085" y2="206"/>
+      <line x1="930" y1="78" x2="965" y2="192"/>
+      <line x1="965" y1="192" x2="1085" y2="206"/>
+    </g>
+    <circle cx="930" cy="78" r="6" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="128" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="1040" cy="128" r="4.5" fill="#f8fafc">
+      <animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1125" cy="74" r="5" fill="#818cf8">
+      <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="965" cy="192" r="5.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1085" cy="206" r="6" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.85;0.3;0.85" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Live pill -->
+    <g transform="translate(56, 42)">
+      <rect width="318" height="28" rx="14" fill="#0f172a" fill-opacity="0.86" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="17" cy="14" r="4.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="30" y="18" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#e2e8f0">STAGE T2C CONFIRMÉ · MARS–AVRIL 2027</text>
+    </g>
+    <!-- Main Title -->
+    <text x="56" y="128" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#f8fafc">Clément « Klemz » Sauzède</text>
+    <!-- Rotating Subtitle -->
+    <g font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="500" fill="#38bdf8">
+      <text x="56" y="170" opacity="1">BTS SIO SISR · 2e année — Infrastructure &amp; Réseaux
+        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;1" keyTimes="0;0.2;0.25;0.45;0.5;0.7;0.75;0.95;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="56" y="170" opacity="0">Homelab Proxmox VE · NetBird VPN · Wildcard TLS
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0" keyTimes="0;0.22;0.27;0.45;0.5;0.7;0.75;0.95;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="56" y="170" opacity="0">Cloudflare Workers · TypeScript · Automatisation IA
+        <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0" keyTimes="0;0.47;0.5;0.7;0.73;0.95;0.98;0.99;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <!-- Bottom pills -->
+    <g transform="translate(56, 206)" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#cbd5e1">
+      <rect width="146" height="28" rx="14" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="73" y="18" text-anchor="middle">Clermont-Ferrand</text>
+      <g transform="translate(158, 0)">
+        <rect width="142" height="28" rx="14" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.45"/>
+        <text x="71" y="18" text-anchor="middle">Prépa CCNA ITNv7</text>
+      </g>
+      <g transform="translate(312, 0)">
+        <rect width="132" height="28" rx="14" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+        <text x="66" y="18" text-anchor="middle">Parcours Ingé+</text>
+      </g>
+      <g transform="translate(456, 0)">
+        <rect width="114" height="28" rx="14" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24" stroke-opacity="0.45"/>
+        <text x="57" y="18" text-anchor="middle">klemz.live</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="278" rx="20" fill="none" stroke="url(#pborder)" stroke-width="1.5"/>
+</svg>
