@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Clément « Klemz » Sauzède — BTS SIO SISR" width="100%" />
+  <img src="./assets/banner.svg" alt="Klemz — BTS SIO SISR" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://klemz.live"><img src="https://img.shields.io/badge/Portfolio-klemz.live-38bdf8?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio klemz.live" /></a>
   <a href="https://play.klemz.live"><img src="https://img.shields.io/badge/Arcade-play.klemz.live-f59e0b?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Klemz Arcade" /></a>
-  <img src="https://img.shields.io/badge/Stage_T2C-Confirmé_2027-34d399?style=for-the-badge&logo=statuspage&logoColor=white" alt="Stage T2C confirmé mars–avril 2027" />
+  <img src="https://img.shields.io/badge/Stage_2027-Confirmé-34d399?style=for-the-badge&logo=statuspage&logoColor=white" alt="Stage 2e année confirmé 2027" />
   <img src="https://img.shields.io/badge/Formation-BTS_SIO_SISR-818cf8?style=for-the-badge&logo=linux&logoColor=white" alt="BTS SIO SISR" />
-  <a href="mailto:sauzede.clement@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact email" /></a>
+  <a href="https://klemz.live/contact"><img src="https://img.shields.io/badge/Contact-klemz.live-0ea5e9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Contact" /></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="52%" valign="top">
-      <p><strong>Étudiant en 2<sup>e</sup> année de BTS SIO (option SISR)</strong> à Clermont-Ferrand (promo 2025–2027), parcours <strong>Ingé+</strong> & préparation <strong>Cisco CCNA ITNv7</strong>.</p>
+      <p><strong>Étudiant en 2<sup>e</sup> année de BTS SIO (option SISR)</strong> (promo 2025–2027), parcours <strong>Ingé+</strong> & préparation <strong>Cisco CCNA ITNv7</strong>.</p>
       <p>Je conçois, durcis et exploite des infrastructures virtualisées auto-hébergées (<strong>Proxmox VE, NetBird Zero-Trust, Cloudflare Tunnel/Access, AdGuard Split-DNS, Wildcard TLS</strong>).</p>
       <p>J’aime aussi construire des applications web & outils d’automatisation utiles (<strong>Cloudflare Workers, Astro, React, TypeScript, FastAPI, IA locale</strong>).</p>
     </td>
@@ -27,11 +27,11 @@
 
 ```yaml
 profil:
-  identite: "Clément « Klemz » Sauzède"
+  pseudo: "Klemz"
   formation: "BTS SIO SISR — 2e année"
-  localisation: "Clermont-Ferrand, France"
-  stage_2026: "Mairie de Bressolles (réalisé)"
-  stage_2027: "T2C — Mars–Avril 2027 (confirmé)"
+  localisation: "France"
+  stage_2026: "Réalisé (collectivité territoriale)"
+  stage_2027: "Confirmé (mars–avril 2027)"
   objectifs:
     - Cisco CCNA ITNv7
     - Parcours Ingé+
@@ -109,5 +109,5 @@ profil:
 </picture>
 
 <p align="center">
-  <sub>⚡ Clément « Klemz » Sauzède — BTS SIO SISR · Clermont-Ferrand · <a href="https://klemz.live">klemz.live</a></sub>
+  <sub>⚡ Klemz — BTS SIO SISR · <a href="https://klemz.live">klemz.live</a></sub>
 </p>
