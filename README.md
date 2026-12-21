@@ -3,10 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://klemz.live"><img src="https://img.shields.io/badge/Portfolio-klemz.live-38bdf8?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio klemz.live" /></a>
+  <a href="https://klemz.live"><img src="https://img.shields.io/badge/Profil_complet-klemz.live-38bdf8?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Profil complet sur klemz.live" /></a>
   <a href="https://play.klemz.live"><img src="https://img.shields.io/badge/Arcade-play.klemz.live-f59e0b?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Klemz Arcade" /></a>
-  <img src="https://img.shields.io/badge/Stage_2027-Confirmé-34d399?style=for-the-badge&logo=statuspage&logoColor=white" alt="Stage 2e année confirmé 2027" />
-  <img src="https://img.shields.io/badge/Formation-BTS_SIO_SISR-818cf8?style=for-the-badge&logo=linux&logoColor=white" alt="BTS SIO SISR" />
+  <img src="https://img.shields.io/badge/Focus-Infra_%C2%B7_R%C3%A9seaux_%C2%B7_IA-818cf8?style=for-the-badge&logo=linux&logoColor=white" alt="Infrastructure, Réseaux et IA" />
   <a href="https://klemz.live/contact"><img src="https://img.shields.io/badge/Contact-klemz.live-0ea5e9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Contact" /></a>
 </p>
 
@@ -14,28 +13,25 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## 🎯 À propos
+## 🚀 Vitrine technique
 
 <table>
   <tr>
     <td width="52%" valign="top">
-      <p><strong>Étudiant en 2<sup>e</sup> année de BTS SIO (option SISR)</strong> (promo 2025–2027), parcours <strong>Ingé+</strong> & préparation <strong>Cisco CCNA ITNv7</strong>.</p>
-      <p>Je conçois, durcis et exploite des infrastructures virtualisées auto-hébergées (<strong>Proxmox VE, NetBird Zero-Trust, Cloudflare Tunnel/Access, AdGuard Split-DNS, Wildcard TLS</strong>).</p>
-      <p>J’aime aussi construire des applications web & outils d’automatisation utiles (<strong>Cloudflare Workers, Astro, React, TypeScript, FastAPI, IA locale</strong>).</p>
+      <p>Ce compte GitHub rassemble mes <strong>projets techniques</strong> autour de l’infrastructure, des réseaux, de la virtualisation, du cloud edge et de l’automatisation IA.</p>
+      <p>Retrouve la présentation complète de mon parcours, mes projets détaillés et mes moyens de contact directement sur <strong><a href="https://klemz.live">klemz.live</a></strong>.</p>
     </td>
     <td width="48%" valign="top">
 
 ```yaml
-profil:
-  pseudo: "Klemz"
-  formation: "BTS SIO SISR — 2e année"
-  localisation: "France"
-  stage_2026: "Réalisé (collectivité territoriale)"
-  stage_2027: "Confirmé (mars–avril 2027)"
-  objectifs:
-    - Cisco CCNA ITNv7
-    - Parcours Ingé+
-    - Infra, Sécurité & Automatisation IA
+vitrine:
+  alias: "Klemz"
+  portfolio: "https://klemz.live"
+  arcade: "https://play.klemz.live"
+  domaines:
+    - Infrastructure & Virtualisation
+    - Réseaux & Sécurité
+    - Web, Edge & Automatisation IA
 ```
 
   </td>
@@ -109,5 +105,5 @@ profil:
 </picture>
 
 <p align="center">
-  <sub>⚡ Klemz — BTS SIO SISR · <a href="https://klemz.live">klemz.live</a></sub>
+  <sub>⚡ Klemz — Vitrine technique · Présentation complète sur <a href="https://klemz.live">klemz.live</a></sub>
 </p>
