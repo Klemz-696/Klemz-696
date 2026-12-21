@@ -45,27 +45,21 @@ vitrine:
 ## 🛠️ Stack & Technologies
 
 <p align="center">
-  <strong>Systèmes · Réseaux · Virtualisation · Cloud</strong><br/><br/>
-  <img src="https://skillicons.dev/icons?i=debian,linux,windows,powershell,bash,docker,nginx,cloudflare&theme=dark" alt="Systèmes, Réseaux, Docker et Cloudflare" />
+  <strong>Pratique directe — Systèmes, Virtualisation, Réseaux & Edge</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=linux,debian,fedora,windows,docker,nginx,cloudflare,git&theme=dark" alt="Systèmes, Virtualisation, Réseaux et Cloudflare" />
 </p>
 
 <p align="center">
-  <strong>Développement Web · API · IA locale</strong><br/><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,astro,nextjs,tailwind,fastapi,nodejs,html,css&theme=dark" alt="Développement Web, API et Python" />
+  <strong>Utilisés en projets — Web, API, Supervision & IA (workflow assisté par IA)</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,astro,nextjs,tailwind,fastapi,nodejs,grafana,prometheus,postgres,sqlite,githubactions&theme=dark" alt="Web, API, Supervision et CI/CD" />
 </p>
 
-<p align="center">
-  <strong>Supervision · Données · Outillage</strong><br/><br/>
-  <img src="https://skillicons.dev/icons?i=grafana,prometheus,postgres,sqlite,prisma,git,githubactions,postman&theme=dark" alt="Supervision, Bases de données et DevOps" />
-</p>
-
-| Domaine | Technologies & pratiques |
+| Niveau de pratique | Domaines & technologies |
 |---|---|
-| **Systèmes** | Windows Server 2022 (AD, DNS, DHCP, GPO, PKI) · Debian / Linux · Bash · PowerShell |
-| **Virtualisation** | Proxmox VE (VM, LXC, templates Cloud-Init, `vzdump`) · Docker / Docker Compose |
-| **Réseaux & Sécurité** | OPNsense (VLAN / DMZ) · NetBird / WireGuard · AdGuard Split-DNS · Nginx Proxy Manager · Let's Encrypt DNS-01 · Cloudflare Tunnel & Access |
-| **Supervision** | Beszel · Uptime Kuma · Zabbix · Grafana · Prometheus |
-| **Développement** | TypeScript · React 19 · Astro 5 · Next.js · Tailwind CSS v4 · Python / FastAPI · Cloudflare Workers, KV, D1 & Durable Objects |
+| **Pratique directe** *(Homelab & usage régulier)* | `Proxmox VE` · `VMware` · `Docker / Compose` · `Portainer` · `OPNsense` · `WireGuard` · `NetBird` · `AdGuard Home` · `Nginx Proxy Manager` · `Cloudflare` (DNS, Tunnel, Pages, Workers, Access) · `Debian / Ubuntu` · `Fedora` (dual boot) · `Beszel` · `Uptime Kuma` · `VLAN / Routage` |
+| **Intégration en projets** *(piloté avec agents IA)* | `Windows Server` (AD DS, DNS, DHCP, GPO, AD CS) · `PowerShell / Bash` · `WAPT` · `GLPI` · `Zabbix` · `Grafana` · `Prometheus` · `BorgBackup` · `Vaultwarden` · `Let's Encrypt` · `TypeScript` · `React` · `Astro` · `Next.js` · `Tailwind CSS` · `Python / FastAPI` · `Node.js` · `SQL / PostgreSQL / SQLite / MariaDB` · `InfluxDB` · `Cloudflare D1 / KV / DO` · `Ollama / RAG / MCP` · `GitHub Actions` |
+
+> **Transparence :** j’assure l’architecture, le choix des briques, le câblage réseau, les tests et la mise en production. Pour le scripting (`Bash`/`PowerShell`) et une partie du code applicatif, j’utilise activement des **agents IA** en paire — je ne prétends pas mémoriser chaque commande CLI.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
